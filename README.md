@@ -2,8 +2,6 @@
 
 My name is **Rodrigo Stefanes**. I am currently completing my Bachelor's degree in **Mathematics** at the Universidade Federal de Santa Catarina (**UFSC**) in Brazil.
 
-My academic interests lie primarily in **Logic** and its applications to **Computer Science**.
-
 **Check more about me on my website:** [rodrigostefanes.github.io](https://rodrigostefanes.github.io/)
 
 ---
